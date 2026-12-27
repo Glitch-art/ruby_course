@@ -1,7 +1,7 @@
 require_relative 'crud'
 
 users = [
-    {username: "Student One",    password: "password1"},
+    {username: "Student One", password: "password1"},
     {username: "Juan",      password: "password2"},
     {username: "Andrea",    password: "password3"},
     {username: "Julieta",    password: "password4"},

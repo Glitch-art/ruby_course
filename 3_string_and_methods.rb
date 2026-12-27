@@ -1,6 +1,6 @@
 # String concatenation
-first_name = "Student One"
-last_name = "Student Two"
+first_name = "Student"
+last_name = "One"
 puts first_name + " " + last_name
 
 # String interpolation
@@ -18,7 +18,7 @@ p 10.0.class        # Float
 p 10.to_s.class     # String
 
 p full_name.length      # 15
-p full_name.capitalize  # Student One Student Two
+p full_name.capitalize  # Student one
 p full_name.reverse
 
 p full_name.empty?  # false

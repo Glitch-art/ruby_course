@@ -30,8 +30,8 @@ class Student
   end
 end
 
-student_1 = Student.new("Student", "One", "pipe", "student1@example.invalid", "password_1")
-student_2 = Student.new("John", "Doe", "jonhny", "student2@example.invalid", "password_2")
+student_1 = Student.new("Student", "One", "student_one", "student1@example.invalid", "password_1")
+student_2 = Student.new("Student", "Two", "student_two", "student2@example.invalid", "password_2")
 
 puts student_1.first_name
 puts student_1
